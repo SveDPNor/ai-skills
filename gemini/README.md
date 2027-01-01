@@ -3,7 +3,7 @@
 Skills for the Gemini app and web (formerly Gems). One folder per skill, each with a `SKILL.md` in its root:
 
 ```
-gemini/<skill-name>/SKILL.md
+gemini/<function>-gemini/SKILL.md
 ```
 
 `SKILL.md` starts with YAML frontmatter, followed by the instructions:

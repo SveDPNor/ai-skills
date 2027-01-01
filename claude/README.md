@@ -3,7 +3,7 @@
 One folder per skill, each with a `SKILL.md`:
 
 ```
-claude/<skill-name>/SKILL.md
+claude/<function>-claude/SKILL.md
 ```
 
 `SKILL.md` starts with YAML frontmatter:
