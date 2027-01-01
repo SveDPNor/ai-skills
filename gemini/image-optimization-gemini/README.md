@@ -1,6 +1,6 @@
 # image-optimization-gemini
 
-Analyzes, reviews, optimizes and upscales images in Gemini. Feedback is given in Norwegian.
+Analyzes, reviews, optimizes and upscales images in Gemini. It responds in the user's language.
 
 ## Use it for
 

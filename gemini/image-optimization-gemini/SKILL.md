@@ -4,7 +4,7 @@ description: Analyze, review, optimize or upscale images. Use when the user asks
 ---
 # Image Optimization and Enhancement
 
-Analyzes the technical and visual quality of an image, gives structured feedback in Norwegian, and guides upscaling, noise reduction, DPI assessment and export.
+Analyzes the technical and visual quality of an image, gives structured feedback in the user's language, and guides upscaling, noise reduction, DPI assessment and export.
 
 ## When to use this skill
 
